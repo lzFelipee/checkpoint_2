@@ -44,12 +44,12 @@ O projeto está organizado em camadas:
 
 ## Entidade
 
-A aplicação utiliza a entidade Pedido com os seguintes atributos:
+A aplicação utiliza a entidade **Order**, com os seguintes atributos:
 
 - id  
-- clienteNome  
-- dataPedido  
-- valorTotal  
+- clientName  
+- orderDate  
+- totalValue  
 
 ---
 
@@ -67,11 +67,11 @@ A API permite:
 
 ## Endpoints
 
-- GET /pedidos  
-- GET /pedidos/{id}  
-- POST /pedidos  
-- PUT /pedidos/{id}  
-- DELETE /pedidos/{id}  
+- GET /orders  
+- GET /orders/{id}  
+- POST /orders  
+- PUT /orders/{id}  
+- DELETE /orders/{id}  
 
 ---
 
@@ -87,7 +87,7 @@ Para executar o projeto:
 
 1. Abrir o projeto em uma IDE  
 2. Executar a classe Checkpoint2Application  
-3. Acessar http://localhost:8085/pedidos  
+3. Acessar http://localhost:8085/orders  
 
 ---
 
